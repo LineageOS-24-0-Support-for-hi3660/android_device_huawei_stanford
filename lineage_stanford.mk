@@ -25,7 +25,7 @@ PRODUCT_MANUFACTURER := HUAWEI
 PRODUCT_GMS_CLIENTID_BASE := android-huawei
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="STF-L09-user 9.1.0 HUAWEISTF-L09 231-OVS-LGRP2 release-keys"
+    BuildDesc="STF-L09-user 9.1.0 HUAWEISTF-L09 231-OVS-LGRP2 release-keys"
 
 # Set BUILD_FINGERPRINT variable to be picked up by both system and vendor build.prop
 BUILD_FINGERPRINT := "HONOR/STF-L09/HWSTF:9/HUAWEISTF-L09/9.1.0.231C432:user/release-keys"

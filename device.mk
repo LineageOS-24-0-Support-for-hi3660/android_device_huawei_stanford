@@ -25,6 +25,7 @@ BOARD_HAVE_IR := true
 # Input
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/fingerprint.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/fingerprint.kl \
+    $(LOCAL_PATH)/keylayout/huawei_ts_kit.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/huawei_ts_kit.kl \
     $(LOCAL_PATH)/keylayout/touch_key.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/touch_key.kl
 
 # Soong namespaces

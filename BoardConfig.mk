@@ -20,5 +20,11 @@ TARGET_USERIMAGES_USE_F2FS := true
 BOARD_USERDATAIMAGE_FILE_SYSTEM_TYPE := f2fs
 $(call soong_config_set_bool,f2fs_tools,huawei_emui9,true)
 
+# BCM43455 selects the AP role from the firmware name. Restore STA firmware
+# explicitly on the way back, as the driver remembers the last override.
+WIFI_DRIVER_FW_PATH_PARAM := "/sys/module/bcmdhd/parameters/firmware_path"
+WIFI_DRIVER_FW_PATH_STA := "/vendor/firmware/fw_bcm43455_hw.bin"
+WIFI_DRIVER_FW_PATH_AP := "/vendor/firmware/fw_bcm43455_apsta_hw.bin"
+
 # Inherit the proprietary files
 include vendor/huawei/stanford/BoardConfigVendor.mk
